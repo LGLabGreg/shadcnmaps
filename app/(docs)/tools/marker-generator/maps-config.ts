@@ -81,6 +81,8 @@ import { LondonBoroughsMapData } from '@/registry/shadcnmaps/map-data/london-bor
 import { louisianaMapData } from '@/registry/shadcnmaps/map-data/louisiana'
 import { luxembourgMapData } from '@/registry/shadcnmaps/map-data/luxembourg'
 import { macauMapData } from '@/registry/shadcnmaps/map-data/macau'
+import { macedoniaMapData } from '@/registry/shadcnmaps/map-data/macedonia'
+import { macedoniaMunicipalitiesMapData } from '@/registry/shadcnmaps/map-data/macedonia-municipalities'
 import { maineMapData } from '@/registry/shadcnmaps/map-data/maine'
 import { malaysiaMapData } from '@/registry/shadcnmaps/map-data/malaysia'
 import { marylandMapData } from '@/registry/shadcnmaps/map-data/maryland'
@@ -275,6 +277,11 @@ export const MAPS: Record<string, { data: MapData; label: string }> = {
   louisiana: { data: louisianaMapData, label: 'Louisiana' },
   luxembourg: { data: luxembourgMapData, label: 'Luxembourg' },
   macau: { data: macauMapData, label: 'Macau' },
+  'macedonia-municipalities': {
+    data: macedoniaMunicipalitiesMapData,
+    label: 'Macedonia Municipalities',
+  },
+  macedonia: { data: macedoniaMapData, label: 'Macedonia' },
   maine: { data: maineMapData, label: 'Maine' },
   malaysia: { data: malaysiaMapData, label: 'Malaysia' },
   maryland: { data: marylandMapData, label: 'Maryland' },

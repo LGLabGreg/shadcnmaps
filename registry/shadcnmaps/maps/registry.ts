@@ -1382,6 +1382,26 @@ export const maps = [
     ],
   },
   {
+    name: 'macedonia',
+    type: 'registry:component',
+    title: 'Macedonia',
+    description:
+      'Interactive Macedonia map with 8 regions. Supports click, hover, selection, tooltips, and custom markers.',
+    registryDependencies: [registryUrl('map')],
+    files: [
+      {
+        path: 'registry/shadcnmaps/maps/macedonia.tsx',
+        type: 'registry:file',
+        target: 'components/shadcnmaps/maps/macedonia.tsx',
+      },
+      {
+        path: 'registry/shadcnmaps/map-data/macedonia.ts',
+        type: 'registry:file',
+        target: 'components/shadcnmaps/map-data/macedonia.ts',
+      },
+    ],
+  },
+  {
     name: 'malaysia',
     type: 'registry:component',
     title: 'Malaysia',
@@ -3518,6 +3538,26 @@ export const maps = [
         path: 'registry/shadcnmaps/map-data/london-boroughs.ts',
         type: 'registry:file',
         target: 'components/shadcnmaps/map-data/london-boroughs.ts',
+      },
+    ],
+  },
+  {
+    name: 'macedonia-municipalities',
+    type: 'registry:component',
+    title: 'Macedonia Municipalities',
+    description:
+      'Interactive Macedonia Municipalities map with 80 regions. Supports click, hover, selection, tooltips, and custom markers.',
+    registryDependencies: [registryUrl('map')],
+    files: [
+      {
+        path: 'registry/shadcnmaps/maps/macedonia-municipalities.tsx',
+        type: 'registry:file',
+        target: 'components/shadcnmaps/maps/macedonia-municipalities.tsx',
+      },
+      {
+        path: 'registry/shadcnmaps/map-data/macedonia-municipalities.ts',
+        type: 'registry:file',
+        target: 'components/shadcnmaps/map-data/macedonia-municipalities.ts',
       },
     ],
   },

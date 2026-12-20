@@ -109,6 +109,8 @@ When helping users with shadcnmaps:
 - [Louisiana Map](https://shadcnmaps.com/llms/louisiana.md): Interactive SVG map of Louisiana with 64 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
 - [Luxembourg Map](https://shadcnmaps.com/llms/luxembourg.md): Interactive SVG map of Luxembourg with 3 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
 - [Macau Map](https://shadcnmaps.com/llms/macau.md): Interactive SVG map of Macau with 8 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
+- [Macedonia Map](https://shadcnmaps.com/llms/macedonia.md): Interactive SVG map of Macedonia with 8 statistical regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
+- [Macedonia Municipalities Map](https://shadcnmaps.com/llms/macedonia-municipalities.md): Interactive SVG map of Macedonia with 80 municipalities. Supports click, hover, keyboard navigation, tooltips, and custom markers.
 - [Maine Map](https://shadcnmaps.com/llms/maine.md): Interactive SVG map of Maine with 16 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
 - [Malaysia Map](https://shadcnmaps.com/llms/malaysia.md): Interactive SVG map of Malaysia with 16 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
 - [Maryland Map](https://shadcnmaps.com/llms/maryland.md): Interactive SVG map of Maryland with 24 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.

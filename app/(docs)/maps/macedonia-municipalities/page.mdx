@@ -1,0 +1,24 @@
+import { MapPage } from '@/components/docs/map-page'
+import { ExampleLoader } from '@/components/docs/example-loader'
+
+import SimpleExample from './map'
+
+export const metadata = {
+  title: 'Macedonia Municipalities Map',
+  description: 'Interactive SVG map of Macedonia with 80 municipalities. Supports click, hover, keyboard navigation, tooltips, and custom markers.',
+  alternates: { canonical: '/maps/macedonia-municipalities' },
+}
+
+<MapPage
+  title="Macedonia Municipalities Map"
+  description="Interactive SVG map of Macedonia with 80 municipalities. Supports click, hover, keyboard navigation, tooltips, and custom markers."
+  registryName="macedonia-municipalities"
+>
+
+<ExampleLoader
+  filePath='app/(docs)/maps/macedonia-municipalities/map.tsx'
+>
+  <SimpleExample />
+</ExampleLoader>
+
+</MapPage>

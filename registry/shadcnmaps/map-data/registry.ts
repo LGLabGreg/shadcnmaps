@@ -898,6 +898,19 @@ export const mapData = [
     ],
   },
   {
+    name: 'macedonia-data',
+    type: 'registry:file',
+    title: 'Macedonia Data',
+    description: 'SVG path data for Macedonia with 8 regions.',
+    files: [
+      {
+        path: 'registry/shadcnmaps/map-data/macedonia.ts',
+        type: 'registry:file',
+        target: 'components/shadcnmaps/map-data/macedonia.ts',
+      },
+    ],
+  },
+  {
     name: 'malaysia-data',
     type: 'registry:file',
     title: 'Malaysia Data',
@@ -2285,6 +2298,19 @@ export const mapData = [
         path: 'registry/shadcnmaps/map-data/london-boroughs.ts',
         type: 'registry:file',
         target: 'components/shadcnmaps/map-data/london-boroughs.ts',
+      },
+    ],
+  },
+  {
+    name: 'macedonia-municipalities-data',
+    type: 'registry:file',
+    title: 'Macedonia Municipalities Data',
+    description: 'SVG path data for Macedonia Municipalities with 80 regions.',
+    files: [
+      {
+        path: 'registry/shadcnmaps/map-data/macedonia-municipalities.ts',
+        type: 'registry:file',
+        target: 'components/shadcnmaps/map-data/macedonia-municipalities.ts',
       },
     ],
   },
