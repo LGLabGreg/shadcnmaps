@@ -1,20 +1,20 @@
-# Macedonia Map
+# North Macedonia Map
 
-Interactive SVG map of Macedonia with 8 statistical regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
+Interactive SVG map of North Macedonia with 8 statistical regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
 
 ## Installation
 
 ```bash
-npx shadcn@latest add @shadcnmaps/macedonia
+npx shadcn@latest add @shadcnmaps/north-macedonia
 ```
 
 ```tsx
 'use client'
 
-import { MacedoniaMap } from '@/components/shadcnmaps/maps/macedonia'
+import { NorthMacedoniaMap } from '@/components/shadcnmaps/maps/north-macedonia'
 
 export default function SimpleExample() {
-  return <MacedoniaMap />
+  return <NorthMacedoniaMap />
 }
 ```
 

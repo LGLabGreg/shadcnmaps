@@ -1,20 +1,20 @@
-# Macedonia Municipalities Map
+# North Macedonia Municipalities Map
 
-Interactive SVG map of Macedonia with 80 municipalities. Supports click, hover, keyboard navigation, tooltips, and custom markers.
+Interactive SVG map of North Macedonia with 80 municipalities. Supports click, hover, keyboard navigation, tooltips, and custom markers.
 
 ## Installation
 
 ```bash
-npx shadcn@latest add @shadcnmaps/macedonia-municipalities
+npx shadcn@latest add @shadcnmaps/north-macedonia-municipalities
 ```
 
 ```tsx
 'use client'
 
-import { MacedoniaMunicipalitiesMap } from '@/components/shadcnmaps/maps/macedonia-municipalities'
+import { NorthMacedoniaMunicipalitiesMap } from '@/components/shadcnmaps/maps/north-macedonia-municipalities'
 
 export default function SimpleExample() {
-  return <MacedoniaMunicipalitiesMap />
+  return <NorthMacedoniaMunicipalitiesMap />
 }
 ```
 

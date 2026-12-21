@@ -1527,27 +1527,6 @@
       ]
     },
     {
-      "name": "macedonia",
-      "type": "registry:component",
-      "title": "Macedonia",
-      "description": "Interactive Macedonia map with 8 regions. Supports click, hover, selection, tooltips, and custom markers.",
-      "registryDependencies": [
-        "http://localhost:3000/r/map.json"
-      ],
-      "files": [
-        {
-          "path": "registry/shadcnmaps/maps/macedonia.tsx",
-          "type": "registry:file",
-          "target": "components/shadcnmaps/maps/macedonia.tsx"
-        },
-        {
-          "path": "registry/shadcnmaps/map-data/macedonia.ts",
-          "type": "registry:file",
-          "target": "components/shadcnmaps/map-data/macedonia.ts"
-        }
-      ]
-    },
-    {
       "name": "malaysia",
       "type": "registry:component",
       "title": "Malaysia",
@@ -1754,6 +1733,27 @@
           "path": "registry/shadcnmaps/map-data/nicaragua.ts",
           "type": "registry:file",
           "target": "components/shadcnmaps/map-data/nicaragua.ts"
+        }
+      ]
+    },
+    {
+      "name": "north-macedonia",
+      "type": "registry:component",
+      "title": "North Macedonia",
+      "description": "Interactive North Macedonia map with 8 regions. Supports click, hover, selection, tooltips, and custom markers.",
+      "registryDependencies": [
+        "http://localhost:3000/r/map.json"
+      ],
+      "files": [
+        {
+          "path": "registry/shadcnmaps/maps/north-macedonia.tsx",
+          "type": "registry:file",
+          "target": "components/shadcnmaps/maps/north-macedonia.tsx"
+        },
+        {
+          "path": "registry/shadcnmaps/map-data/north-macedonia.ts",
+          "type": "registry:file",
+          "target": "components/shadcnmaps/map-data/north-macedonia.ts"
         }
       ]
     },
@@ -3795,27 +3795,6 @@
       ]
     },
     {
-      "name": "macedonia-municipalities",
-      "type": "registry:component",
-      "title": "Macedonia Municipalities",
-      "description": "Interactive Macedonia Municipalities map with 80 regions. Supports click, hover, selection, tooltips, and custom markers.",
-      "registryDependencies": [
-        "http://localhost:3000/r/map.json"
-      ],
-      "files": [
-        {
-          "path": "registry/shadcnmaps/maps/macedonia-municipalities.tsx",
-          "type": "registry:file",
-          "target": "components/shadcnmaps/maps/macedonia-municipalities.tsx"
-        },
-        {
-          "path": "registry/shadcnmaps/map-data/macedonia-municipalities.ts",
-          "type": "registry:file",
-          "target": "components/shadcnmaps/map-data/macedonia-municipalities.ts"
-        }
-      ]
-    },
-    {
       "name": "new-york-city-boroughs",
       "type": "registry:component",
       "title": "New York City Boroughs",
@@ -3833,6 +3812,27 @@
           "path": "registry/shadcnmaps/map-data/new-york-city-boroughs.ts",
           "type": "registry:file",
           "target": "components/shadcnmaps/map-data/new-york-city-boroughs.ts"
+        }
+      ]
+    },
+    {
+      "name": "north-macedonia-municipalities",
+      "type": "registry:component",
+      "title": "North Macedonia Municipalities",
+      "description": "Interactive North Macedonia Municipalities map with 80 regions. Supports click, hover, selection, tooltips, and custom markers.",
+      "registryDependencies": [
+        "http://localhost:3000/r/map.json"
+      ],
+      "files": [
+        {
+          "path": "registry/shadcnmaps/maps/north-macedonia-municipalities.tsx",
+          "type": "registry:file",
+          "target": "components/shadcnmaps/maps/north-macedonia-municipalities.tsx"
+        },
+        {
+          "path": "registry/shadcnmaps/map-data/north-macedonia-municipalities.ts",
+          "type": "registry:file",
+          "target": "components/shadcnmaps/map-data/north-macedonia-municipalities.ts"
         }
       ]
     },
@@ -4818,19 +4818,6 @@
       ]
     },
     {
-      "name": "macedonia-data",
-      "type": "registry:file",
-      "title": "Macedonia Data",
-      "description": "SVG path data for Macedonia with 8 regions.",
-      "files": [
-        {
-          "path": "registry/shadcnmaps/map-data/macedonia.ts",
-          "type": "registry:file",
-          "target": "components/shadcnmaps/map-data/macedonia.ts"
-        }
-      ]
-    },
-    {
       "name": "malaysia-data",
       "type": "registry:file",
       "title": "Malaysia Data",
@@ -4957,6 +4944,19 @@
           "path": "registry/shadcnmaps/map-data/nicaragua.ts",
           "type": "registry:file",
           "target": "components/shadcnmaps/map-data/nicaragua.ts"
+        }
+      ]
+    },
+    {
+      "name": "north-macedonia-data",
+      "type": "registry:file",
+      "title": "North Macedonia Data",
+      "description": "SVG path data for North Macedonia with 8 regions.",
+      "files": [
+        {
+          "path": "registry/shadcnmaps/map-data/north-macedonia.ts",
+          "type": "registry:file",
+          "target": "components/shadcnmaps/map-data/north-macedonia.ts"
         }
       ]
     },
@@ -6222,19 +6222,6 @@
       ]
     },
     {
-      "name": "macedonia-municipalities-data",
-      "type": "registry:file",
-      "title": "Macedonia Municipalities Data",
-      "description": "SVG path data for Macedonia Municipalities with 80 regions.",
-      "files": [
-        {
-          "path": "registry/shadcnmaps/map-data/macedonia-municipalities.ts",
-          "type": "registry:file",
-          "target": "components/shadcnmaps/map-data/macedonia-municipalities.ts"
-        }
-      ]
-    },
-    {
       "name": "new-york-city-boroughs-data",
       "type": "registry:file",
       "title": "New York City Boroughs Data",
@@ -6244,6 +6231,19 @@
           "path": "registry/shadcnmaps/map-data/new-york-city-boroughs.ts",
           "type": "registry:file",
           "target": "components/shadcnmaps/map-data/new-york-city-boroughs.ts"
+        }
+      ]
+    },
+    {
+      "name": "north-macedonia-municipalities-data",
+      "type": "registry:file",
+      "title": "North Macedonia Municipalities Data",
+      "description": "SVG path data for North Macedonia Municipalities with 80 regions.",
+      "files": [
+        {
+          "path": "registry/shadcnmaps/map-data/north-macedonia-municipalities.ts",
+          "type": "registry:file",
+          "target": "components/shadcnmaps/map-data/north-macedonia-municipalities.ts"
         }
       ]
     },

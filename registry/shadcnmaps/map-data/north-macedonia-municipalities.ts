@@ -3,9 +3,9 @@
 // Modified: dissolved, simplified and reprojected.
 import type { MapData } from '@/registry/shadcnmaps/types'
 
-export const macedoniaMunicipalitiesMapData = {
-  id: 'macedonia-municipalities',
-  name: 'Macedonia Municipalities',
+export const northMacedoniaMunicipalitiesMapData = {
+  id: 'north-macedonia-municipalities',
+  name: 'North Macedonia Municipalities',
   viewBox: '0 0 700.4 549.3',
   regions: [
     {

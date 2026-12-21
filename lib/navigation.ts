@@ -116,7 +116,6 @@ export const navigation: NavSection[] = [
           { title: 'Lithuania', href: '/maps/lithuania' },
           { title: 'Luxembourg', href: '/maps/luxembourg' },
           { title: 'Macau', href: '/maps/macau' },
-          { title: 'Macedonia', href: '/maps/macedonia' },
           { title: 'Malaysia', href: '/maps/malaysia' },
           { title: 'Mexico', href: '/maps/mexico' },
           { title: 'Monaco', href: '/maps/monaco' },
@@ -127,6 +126,7 @@ export const navigation: NavSection[] = [
           { title: 'New Zealand', href: '/maps/new-zealand' },
           { title: 'Nicaragua', href: '/maps/nicaragua' },
           { title: 'Nigeria', href: '/maps/nigeria' },
+          { title: 'North Macedonia', href: '/maps/north-macedonia' },
           { title: 'Norway', href: '/maps/norway' },
           { title: 'Oman', href: '/maps/oman' },
           { title: 'Pakistan', href: '/maps/pakistan' },
@@ -235,12 +235,12 @@ export const navigation: NavSection[] = [
           { title: 'France Départements', href: '/maps/france-departements' },
           { title: 'London Boroughs', href: '/maps/london-boroughs' },
           {
-            title: 'Macedonia Municipalities',
-            href: '/maps/macedonia-municipalities',
-          },
-          {
             title: 'New York City Boroughs',
             href: '/maps/new-york-city-boroughs',
+          },
+          {
+            title: 'North Macedonia Municipalities',
+            href: '/maps/north-macedonia-municipalities',
           },
           { title: 'Northeast USA', href: '/maps/northeast-usa' },
           { title: 'Palestine & Israel', href: '/maps/palestine-israel' },
