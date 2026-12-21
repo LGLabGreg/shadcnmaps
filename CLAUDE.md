@@ -10,7 +10,7 @@ pnpm build              # Production build (builds registry first)
 pnpm lint               # Lint with oxlint
 pnpm lint:fix           # Lint and auto-fix
 pnpm lint:registry      # Lint only registry/ (stricter: --deny-warnings)
-pnpm registry:build     # Build registry JSON: build-registry.ts → shadcn build → build-llms.ts
+pnpm registry:build     # Build registry JSON: build-registry.ts → shadcn build → build-llms.ts → build-maps-config.ts
 ```
 
 Formatter is `oxfmt` (runs via lint-staged on commit). No prettier/eslint — this project uses oxlint + oxfmt.
@@ -39,11 +39,10 @@ All registry source lives under `registry/shadcnmaps/`. The `shadcn build` step 
 
 ### Adding a new map
 
-1. Convert JSMaps data: `tsx scripts/convert-map.ts {mapName}` (source: `~/github/JSMaps`)
-2. Create map data file in `registry/shadcnmaps/map-data/{name}.ts`
-3. Create map component in `registry/shadcnmaps/maps/{name}.tsx`
-4. Add entries to `registry.json` (data item + component item with `registryDependencies`)
-5. Run `pnpm registry:build` to generate `public/r/*.json`
+1. Create map data file in `registry/shadcnmaps/map-data/{name}.ts`
+2. Create map component in `registry/shadcnmaps/maps/{name}.tsx`
+3. Add entries to `registry.json` (data item + component item with `registryDependencies`)
+4. Run `pnpm registry:build` to generate `public/r/*.json`
 
 ### Styling
 
