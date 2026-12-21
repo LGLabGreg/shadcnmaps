@@ -120,6 +120,7 @@ import { oklahomaMapData } from '@/registry/shadcnmaps/map-data/oklahoma'
 import { omanMapData } from '@/registry/shadcnmaps/map-data/oman'
 import { oregonMapData } from '@/registry/shadcnmaps/map-data/oregon'
 import { pakistanMapData } from '@/registry/shadcnmaps/map-data/pakistan'
+import { palestineMapData } from '@/registry/shadcnmaps/map-data/palestine'
 import { palestineIsraelMapData } from '@/registry/shadcnmaps/map-data/palestine-israel'
 import { panamaMapData } from '@/registry/shadcnmaps/map-data/panama'
 import { paraguayMapData } from '@/registry/shadcnmaps/map-data/paraguay'
@@ -326,6 +327,7 @@ export const MAPS: Record<string, { data: MapData; label: string }> = {
     data: palestineIsraelMapData,
     label: 'Palestine & Israel',
   },
+  palestine: { data: palestineMapData, label: 'Palestine' },
   panama: { data: panamaMapData, label: 'Panama' },
   paraguay: { data: paraguayMapData, label: 'Paraguay' },
   pennsylvania: { data: pennsylvaniaMapData, label: 'Pennsylvania' },

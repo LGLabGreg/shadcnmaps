@@ -732,7 +732,7 @@ export const mapData = [
     name: 'israel-data',
     type: 'registry:file',
     title: 'Israel Data',
-    description: 'SVG path data for Israel with 6 regions.',
+    description: 'SVG path data for Israel with 7 regions.',
     files: [
       {
         path: 'registry/shadcnmaps/map-data/israel.ts',
@@ -1076,6 +1076,19 @@ export const mapData = [
         path: 'registry/shadcnmaps/map-data/pakistan.ts',
         type: 'registry:file',
         target: 'components/shadcnmaps/map-data/pakistan.ts',
+      },
+    ],
+  },
+  {
+    name: 'palestine-data',
+    type: 'registry:file',
+    title: 'Palestine Data',
+    description: 'SVG path data for Palestine with 16 regions.',
+    files: [
+      {
+        path: 'registry/shadcnmaps/map-data/palestine.ts',
+        type: 'registry:file',
+        target: 'components/shadcnmaps/map-data/palestine.ts',
       },
     ],
   },

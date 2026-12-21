@@ -130,6 +130,7 @@ export const navigation: NavSection[] = [
           { title: 'Norway', href: '/maps/norway' },
           { title: 'Oman', href: '/maps/oman' },
           { title: 'Pakistan', href: '/maps/pakistan' },
+          { title: 'Palestine', href: '/maps/palestine' },
           { title: 'Panama', href: '/maps/panama' },
           { title: 'Paraguay', href: '/maps/paraguay' },
           { title: 'Peru', href: '/maps/peru' },

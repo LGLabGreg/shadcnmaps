@@ -143,7 +143,7 @@ export const palestineIsraelMapData = {
     },
     {
       id: 'HZ',
-      name: 'HaẔafon',
+      name: 'HaZafon',
       abbreviation: 'HZ',
       labelX: 200,
       labelY: 130,
@@ -151,7 +151,7 @@ export const palestineIsraelMapData = {
     },
     {
       id: 'HA',
-      name: 'H̱efa',
+      name: 'Haifa',
       abbreviation: 'HA',
       labelX: 127,
       labelY: 169,
@@ -167,7 +167,7 @@ export const palestineIsraelMapData = {
     },
     {
       id: 'TA',
-      name: 'Tel-Aviv',
+      name: 'Tel Aviv',
       abbreviation: 'TA',
       labelX: 99,
       labelY: 275,

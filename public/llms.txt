@@ -92,7 +92,7 @@ When helping users with shadcnmaps:
 - [Iran Map](https://shadcnmaps.com/llms/iran.md): Interactive SVG map of Iran with 31 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
 - [Iraq Map](https://shadcnmaps.com/llms/iraq.md): Interactive SVG map of Iraq with 18 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
 - [Ireland Map](https://shadcnmaps.com/llms/ireland.md): Interactive SVG map of Ireland with 34 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
-- [Israel Map](https://shadcnmaps.com/llms/israel.md): Interactive SVG map of Israel with 6 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
+- [Israel Map](https://shadcnmaps.com/llms/israel.md): Interactive SVG map of Israel with 7 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
 - [Italy Map](https://shadcnmaps.com/llms/italy.md): Interactive SVG map of Italy with 21 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
 - [Japan Map](https://shadcnmaps.com/llms/japan.md): Interactive SVG map of Japan with 47 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
 - [Jordan Map](https://shadcnmaps.com/llms/jordan.md): Interactive SVG map of Jordan with 12 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
@@ -148,6 +148,7 @@ When helping users with shadcnmaps:
 - [Oman Map](https://shadcnmaps.com/llms/oman.md): Interactive SVG map of Oman with 11 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
 - [Oregon Map](https://shadcnmaps.com/llms/oregon.md): Interactive SVG map of Oregon with 36 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
 - [Pakistan Map](https://shadcnmaps.com/llms/pakistan.md): Interactive SVG map of Pakistan with 8 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
+- [Palestine Map](https://shadcnmaps.com/llms/palestine.md): Interactive SVG map of Palestine with 16 governorates. Supports click, hover, keyboard navigation, tooltips, and custom markers.
 - [Palestine & Israel Map](https://shadcnmaps.com/llms/palestine-israel.md): Interactive SVG map of Palestine & Israel with 23 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
 - [Panama Map](https://shadcnmaps.com/llms/panama.md): Interactive SVG map of Panama with 12 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
 - [Paraguay Map](https://shadcnmaps.com/llms/paraguay.md): Interactive SVG map of Paraguay with 18 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.

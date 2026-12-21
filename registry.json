@@ -1257,7 +1257,7 @@
       "name": "israel",
       "type": "registry:component",
       "title": "Israel",
-      "description": "Interactive Israel map with 6 regions. Supports click, hover, selection, tooltips, and custom markers.",
+      "description": "Interactive Israel map with 7 regions. Supports click, hover, selection, tooltips, and custom markers.",
       "registryDependencies": [
         "http://localhost:3000/r/map.json"
       ],
@@ -1817,6 +1817,27 @@
           "path": "registry/shadcnmaps/map-data/pakistan.ts",
           "type": "registry:file",
           "target": "components/shadcnmaps/map-data/pakistan.ts"
+        }
+      ]
+    },
+    {
+      "name": "palestine",
+      "type": "registry:component",
+      "title": "Palestine",
+      "description": "Interactive Palestine map with 16 regions. Supports click, hover, selection, tooltips, and custom markers.",
+      "registryDependencies": [
+        "http://localhost:3000/r/map.json"
+      ],
+      "files": [
+        {
+          "path": "registry/shadcnmaps/maps/palestine.tsx",
+          "type": "registry:file",
+          "target": "components/shadcnmaps/maps/palestine.tsx"
+        },
+        {
+          "path": "registry/shadcnmaps/map-data/palestine.ts",
+          "type": "registry:file",
+          "target": "components/shadcnmaps/map-data/palestine.ts"
         }
       ]
     },
@@ -4652,7 +4673,7 @@
       "name": "israel-data",
       "type": "registry:file",
       "title": "Israel Data",
-      "description": "SVG path data for Israel with 6 regions.",
+      "description": "SVG path data for Israel with 7 regions.",
       "files": [
         {
           "path": "registry/shadcnmaps/map-data/israel.ts",
@@ -4996,6 +5017,19 @@
           "path": "registry/shadcnmaps/map-data/pakistan.ts",
           "type": "registry:file",
           "target": "components/shadcnmaps/map-data/pakistan.ts"
+        }
+      ]
+    },
+    {
+      "name": "palestine-data",
+      "type": "registry:file",
+      "title": "Palestine Data",
+      "description": "SVG path data for Palestine with 16 regions.",
+      "files": [
+        {
+          "path": "registry/shadcnmaps/map-data/palestine.ts",
+          "type": "registry:file",
+          "target": "components/shadcnmaps/map-data/palestine.ts"
         }
       ]
     },
