@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     absolute: 'shadcnmaps — Interactive SVG Map Components for React',
   },
   description:
-    '170+ interactive SVG map components for React. Countries, continents, and US states. No dependencies — install via shadcn CLI with pure Tailwind CSS styling.',
+    '180+ interactive SVG map components for React. Countries, continents, and US states. No dependencies — install via shadcn CLI with pure Tailwind CSS styling.',
   alternates: { canonical: '/' },
 }
 
