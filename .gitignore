@@ -45,5 +45,4 @@ next-env.d.ts
 
 /docs
 
-# agent skills (restore with `npx skills install`)
 /.agents/
