@@ -111,6 +111,8 @@ import { northAfricaMapData } from '@/registry/shadcnmaps/map-data/north-africa'
 import { northAmericaMapData } from '@/registry/shadcnmaps/map-data/north-america'
 import { northCarolinaMapData } from '@/registry/shadcnmaps/map-data/north-carolina'
 import { northDakotaMapData } from '@/registry/shadcnmaps/map-data/north-dakota'
+import { northMacedoniaMapData } from '@/registry/shadcnmaps/map-data/north-macedonia'
+import { northMacedoniaMunicipalitiesMapData } from '@/registry/shadcnmaps/map-data/north-macedonia-municipalities'
 import { northeastUSAMapData } from '@/registry/shadcnmaps/map-data/northeast-usa'
 import { norwayMapData } from '@/registry/shadcnmaps/map-data/norway'
 import { ohioMapData } from '@/registry/shadcnmaps/map-data/ohio'
@@ -308,6 +310,11 @@ export const MAPS: Record<string, { data: MapData; label: string }> = {
   'north-america': { data: northAmericaMapData, label: 'North America' },
   'north-carolina': { data: northCarolinaMapData, label: 'North Carolina' },
   'north-dakota': { data: northDakotaMapData, label: 'North Dakota' },
+  'north-macedonia-municipalities': {
+    data: northMacedoniaMunicipalitiesMapData,
+    label: 'North Macedonia Municipalities',
+  },
+  'north-macedonia': { data: northMacedoniaMapData, label: 'North Macedonia' },
   'northeast-usa': { data: northeastUSAMapData, label: 'Northeast USA' },
   norway: { data: norwayMapData, label: 'Norway' },
   ohio: { data: ohioMapData, label: 'Ohio' },

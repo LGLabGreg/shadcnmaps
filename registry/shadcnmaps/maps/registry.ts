@@ -1582,6 +1582,26 @@ export const maps = [
     ],
   },
   {
+    name: 'north-macedonia',
+    type: 'registry:component',
+    title: 'North Macedonia',
+    description:
+      'Interactive North Macedonia map with 8 regions. Supports click, hover, selection, tooltips, and custom markers.',
+    registryDependencies: [registryUrl('map')],
+    files: [
+      {
+        path: 'registry/shadcnmaps/maps/north-macedonia.tsx',
+        type: 'registry:file',
+        target: 'components/shadcnmaps/maps/north-macedonia.tsx',
+      },
+      {
+        path: 'registry/shadcnmaps/map-data/north-macedonia.ts',
+        type: 'registry:file',
+        target: 'components/shadcnmaps/map-data/north-macedonia.ts',
+      },
+    ],
+  },
+  {
     name: 'norway',
     type: 'registry:component',
     title: 'Norway',
@@ -3538,6 +3558,27 @@ export const maps = [
         path: 'registry/shadcnmaps/map-data/new-york-city-boroughs.ts',
         type: 'registry:file',
         target: 'components/shadcnmaps/map-data/new-york-city-boroughs.ts',
+      },
+    ],
+  },
+  {
+    name: 'north-macedonia-municipalities',
+    type: 'registry:component',
+    title: 'North Macedonia Municipalities',
+    description:
+      'Interactive North Macedonia Municipalities map with 80 regions. Supports click, hover, selection, tooltips, and custom markers.',
+    registryDependencies: [registryUrl('map')],
+    files: [
+      {
+        path: 'registry/shadcnmaps/maps/north-macedonia-municipalities.tsx',
+        type: 'registry:file',
+        target: 'components/shadcnmaps/maps/north-macedonia-municipalities.tsx',
+      },
+      {
+        path: 'registry/shadcnmaps/map-data/north-macedonia-municipalities.ts',
+        type: 'registry:file',
+        target:
+          'components/shadcnmaps/map-data/north-macedonia-municipalities.ts',
       },
     ],
   },

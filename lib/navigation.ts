@@ -126,6 +126,7 @@ export const navigation: NavSection[] = [
           { title: 'New Zealand', href: '/maps/new-zealand' },
           { title: 'Nicaragua', href: '/maps/nicaragua' },
           { title: 'Nigeria', href: '/maps/nigeria' },
+          { title: 'North Macedonia', href: '/maps/north-macedonia' },
           { title: 'Norway', href: '/maps/norway' },
           { title: 'Oman', href: '/maps/oman' },
           { title: 'Pakistan', href: '/maps/pakistan' },
@@ -236,6 +237,10 @@ export const navigation: NavSection[] = [
           {
             title: 'New York City Boroughs',
             href: '/maps/new-york-city-boroughs',
+          },
+          {
+            title: 'North Macedonia Municipalities',
+            href: '/maps/north-macedonia-municipalities',
           },
           { title: 'Northeast USA', href: '/maps/northeast-usa' },
           { title: 'Palestine & Israel', href: '/maps/palestine-israel' },

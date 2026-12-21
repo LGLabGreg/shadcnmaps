@@ -1028,6 +1028,19 @@ export const mapData = [
     ],
   },
   {
+    name: 'north-macedonia-data',
+    type: 'registry:file',
+    title: 'North Macedonia Data',
+    description: 'SVG path data for North Macedonia with 8 regions.',
+    files: [
+      {
+        path: 'registry/shadcnmaps/map-data/north-macedonia.ts',
+        type: 'registry:file',
+        target: 'components/shadcnmaps/map-data/north-macedonia.ts',
+      },
+    ],
+  },
+  {
     name: 'norway-data',
     type: 'registry:file',
     title: 'Norway Data',
@@ -2298,6 +2311,21 @@ export const mapData = [
         path: 'registry/shadcnmaps/map-data/new-york-city-boroughs.ts',
         type: 'registry:file',
         target: 'components/shadcnmaps/map-data/new-york-city-boroughs.ts',
+      },
+    ],
+  },
+  {
+    name: 'north-macedonia-municipalities-data',
+    type: 'registry:file',
+    title: 'North Macedonia Municipalities Data',
+    description:
+      'SVG path data for North Macedonia Municipalities with 80 regions.',
+    files: [
+      {
+        path: 'registry/shadcnmaps/map-data/north-macedonia-municipalities.ts',
+        type: 'registry:file',
+        target:
+          'components/shadcnmaps/map-data/north-macedonia-municipalities.ts',
       },
     ],
   },

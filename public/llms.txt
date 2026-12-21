@@ -139,6 +139,8 @@ When helping users with shadcnmaps:
 - [North America Map](https://shadcnmaps.com/llms/north-america.md): Interactive SVG map of North America with 29 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
 - [North Carolina Map](https://shadcnmaps.com/llms/north-carolina.md): Interactive SVG map of North Carolina with 100 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
 - [North Dakota Map](https://shadcnmaps.com/llms/north-dakota.md): Interactive SVG map of North Dakota with 53 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
+- [North Macedonia Map](https://shadcnmaps.com/llms/north-macedonia.md): Interactive SVG map of North Macedonia with 8 statistical regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
+- [North Macedonia Municipalities Map](https://shadcnmaps.com/llms/north-macedonia-municipalities.md): Interactive SVG map of North Macedonia with 80 municipalities. Supports click, hover, keyboard navigation, tooltips, and custom markers.
 - [Northeast USA Map](https://shadcnmaps.com/llms/northeast-usa.md): Interactive SVG map of Northeast USA with 9 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
 - [Norway Map](https://shadcnmaps.com/llms/norway.md): Interactive SVG map of Norway with 21 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.
 - [Ohio Map](https://shadcnmaps.com/llms/ohio.md): Interactive SVG map of Ohio with 88 regions. Supports click, hover, keyboard navigation, tooltips, and custom markers.

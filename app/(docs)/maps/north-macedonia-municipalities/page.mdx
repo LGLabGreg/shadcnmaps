@@ -1,0 +1,24 @@
+import { MapPage } from '@/components/docs/map-page'
+import { ExampleLoader } from '@/components/docs/example-loader'
+
+import SimpleExample from './map'
+
+export const metadata = {
+  title: 'North Macedonia Municipalities Map',
+  description: 'Interactive SVG map of North Macedonia with 80 municipalities. Supports click, hover, keyboard navigation, tooltips, and custom markers.',
+  alternates: { canonical: '/maps/north-macedonia-municipalities' },
+}
+
+<MapPage
+  title="North Macedonia Municipalities Map"
+  description="Interactive SVG map of North Macedonia with 80 municipalities. Supports click, hover, keyboard navigation, tooltips, and custom markers."
+  registryName="north-macedonia-municipalities"
+>
+
+<ExampleLoader
+  filePath='app/(docs)/maps/north-macedonia-municipalities/map.tsx'
+>
+  <SimpleExample />
+</ExampleLoader>
+
+</MapPage>
