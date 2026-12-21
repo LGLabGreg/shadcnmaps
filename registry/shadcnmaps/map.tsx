@@ -2,6 +2,7 @@
 
 import { cn } from '@/lib/utils'
 import {
+  type CSSProperties,
   type PointerEvent as ReactPointerEvent,
   type ReactNode,
   useCallback,
@@ -496,12 +497,13 @@ function MapInner({
         viewBox={data.viewBox}
         className={cn('h-auto w-full', className)}
         style={
-          enableZoom
-            ? {
-                touchAction: 'none',
-                cursor: zoomState.scale > 1 ? 'grab' : undefined,
-              }
-            : undefined
+          {
+            '--map-label-size': `${Math.min(10, viewBox.width / 70)}px`,
+            ...(enableZoom && {
+              touchAction: 'none',
+              cursor: zoomState.scale > 1 ? 'grab' : undefined,
+            }),
+          } as CSSProperties
         }
         onPointerDown={enableZoom ? handlePointerDown : undefined}
         onPointerLeave={() => {
