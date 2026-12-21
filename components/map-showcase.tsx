@@ -47,7 +47,7 @@ export function MapShowcase() {
             variant='outline'
             render={
               <Link href='/maps'>
-                Browse all 170+ maps <ArrowRight />
+                Browse all 180+ maps <ArrowRight />
               </Link>
             }
             nativeButton={false}

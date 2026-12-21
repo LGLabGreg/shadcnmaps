@@ -42,7 +42,7 @@ export function Hero() {
             <Button
               variant='outline'
               size='lg'
-              render={<Link href='/maps'>Browse 170+ maps</Link>}
+              render={<Link href='/maps'>Browse 180+ maps</Link>}
               nativeButton={false}
             />
           </div>

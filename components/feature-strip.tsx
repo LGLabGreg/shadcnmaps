@@ -4,7 +4,7 @@ const features = [
     description: 'Pure React and SVG. No external mapping libraries needed.',
   },
   {
-    title: '170+ Maps',
+    title: '180+ Maps',
     description:
       'Countries, continents, US states. Install only what you need.',
   },

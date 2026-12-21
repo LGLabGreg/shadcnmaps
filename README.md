@@ -2,7 +2,7 @@
 
 [![shadcnmaps](public/og.jpg)](https://shadcnmaps.com)
 
-170+ interactive SVG map components for React, built for the [shadcn/ui](https://ui.shadcn.com/) registry.
+180+ interactive SVG map components for React, built for the [shadcn/ui](https://ui.shadcn.com/) registry.
 
 [Get started](https://shadcnmaps.com/overview/getting-started) | [Browse maps](https://shadcnmaps.com/maps) | [API reference](https://shadcnmaps.com/overview/api-reference)
 
