@@ -30,6 +30,8 @@ export interface MapData {
   name: string
   /** SVG viewBox string (e.g., "0 0 930 590") */
   viewBox: string
+  /** Region label font size in SVG units. Defaults to the viewBox width / 70 */
+  labelSize?: number
   /** Array of region path data */
   regions: MapRegionData[]
 }

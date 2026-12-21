@@ -498,7 +498,7 @@ function MapInner({
         className={cn('h-auto w-full', className)}
         style={
           {
-            '--map-label-size': `${viewBox.width / 70}px`,
+            '--map-label-size': `${data.labelSize ?? viewBox.width / 70}px`,
             ...(enableZoom && {
               touchAction: 'none',
               cursor: zoomState.scale > 1 ? 'grab' : undefined,

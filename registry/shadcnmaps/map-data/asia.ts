@@ -4,6 +4,7 @@ export const asiaMapData = {
   id: 'asia',
   name: 'Asia',
   viewBox: '0 0 700.4 540.6',
+  labelSize: 7,
   regions: [
     {
       id: 'IR',
