@@ -58,7 +58,7 @@ Do not add Claude attribution to PR titles or descriptions — no "🤖 Generate
 
 ## UI components
 
-Always use [shadcn/ui](https://ui.shadcn.com/) components for the docs site UI. When you need a new component, use the `/shadcn` skill to add it (e.g. `/shadcn add button`). Do not build custom UI primitives (buttons, cards, dialogs, inputs, etc.) when a shadcn equivalent exists.
+Always use [shadcn/ui](https://ui.shadcn.com/) components for the docs site UI. When you need a new component, use the `/shadcn` skill to add it (e.g. `/shadcn add button`). The skill is restored from `skills-lock.json` with `npx skills install`; if `.claude/skills/shadcn` is a broken link, run that first. Do not build custom UI primitives (buttons, cards, dialogs, inputs, etc.) when a shadcn equivalent exists.
 
 ## Lessons learned
 
