@@ -1,3 +1,4 @@
+import { execFileSync } from 'child_process'
 import { readdirSync, readFileSync, writeFileSync } from 'fs'
 import { resolve } from 'path'
 
@@ -60,4 +61,5 @@ ${entries}
 `
 
 writeFileSync(OUTPUT, output)
+execFileSync('oxfmt', [OUTPUT], { stdio: 'inherit' })
 console.log(`✓ Built maps-config with ${maps.length} maps`)
