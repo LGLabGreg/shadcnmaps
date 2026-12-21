@@ -1,0 +1,24 @@
+import { MapPage } from '@/components/docs/map-page'
+import { ExampleLoader } from '@/components/docs/example-loader'
+
+import SimpleExample from './map'
+
+export const metadata = {
+  title: 'Palestine Map',
+  description: 'Interactive SVG map of Palestine with 16 governorates. Supports click, hover, keyboard navigation, tooltips, and custom markers.',
+  alternates: { canonical: '/maps/palestine' },
+}
+
+<MapPage
+  title="Palestine Map"
+  description="Interactive SVG map of Palestine with 16 governorates. Supports click, hover, keyboard navigation, tooltips, and custom markers."
+  registryName="palestine"
+>
+
+<ExampleLoader
+  filePath='app/(docs)/maps/palestine/map.tsx'
+>
+  <SimpleExample />
+</ExampleLoader>
+
+</MapPage>

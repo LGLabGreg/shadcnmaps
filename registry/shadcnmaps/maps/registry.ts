@@ -1126,7 +1126,7 @@ export const maps = [
     type: 'registry:component',
     title: 'Israel',
     description:
-      'Interactive Israel map with 6 regions. Supports click, hover, selection, tooltips, and custom markers.',
+      'Interactive Israel map with 7 regions. Supports click, hover, selection, tooltips, and custom markers.',
     registryDependencies: [registryUrl('map')],
     files: [
       {
@@ -1658,6 +1658,26 @@ export const maps = [
         path: 'registry/shadcnmaps/map-data/pakistan.ts',
         type: 'registry:file',
         target: 'components/shadcnmaps/map-data/pakistan.ts',
+      },
+    ],
+  },
+  {
+    name: 'palestine',
+    type: 'registry:component',
+    title: 'Palestine',
+    description:
+      'Interactive Palestine map with 16 regions. Supports click, hover, selection, tooltips, and custom markers.',
+    registryDependencies: [registryUrl('map')],
+    files: [
+      {
+        path: 'registry/shadcnmaps/maps/palestine.tsx',
+        type: 'registry:file',
+        target: 'components/shadcnmaps/maps/palestine.tsx',
+      },
+      {
+        path: 'registry/shadcnmaps/map-data/palestine.ts',
+        type: 'registry:file',
+        target: 'components/shadcnmaps/map-data/palestine.ts',
       },
     ],
   },
